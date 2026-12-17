@@ -1,0 +1,4 @@
+{"name":"livemap","chip":"esp32","build":"20261203-021411","flash_size":"4MB",
+ "parts":[{"offset":4096,"file":"bootloader.bin"},{"offset":32768,"file":"partitions.bin"},
+          {"offset":57344,"file":"boot_app0.bin"},{"offset":65536,"file":"app.bin"}],
+ "erase":[{"offset":36864,"size":20480}]}

@@ -1,0 +1,30 @@
+# secrets
+firmware/secrets.h
+mapper/local.properties
+
+# firmware binaries bundled into the app (built locally; they contain your WiFi defaults and OTA password)
+mapper/app/src/main/assets/firmware/*.bin
+
+# build output
+build/
+firmware/*/build/
+mapper/.gradle/
+mapper/build/
+mapper/app/build/
+mapper/.cxx/
+mapper/app/.cxx/
+mapping/native/obj/
+mapping/native/live_sim
+mapping/native/live_replay
+mapping/native/tests/live_tests
+
+# python
+__pycache__/
+.venv/
+
+# recordings you make yourself
+recordings/
+*.part
+
+# local Claude Code launcher
+.start-claude.sh

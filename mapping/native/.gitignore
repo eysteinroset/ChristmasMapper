@@ -1,0 +1,4 @@
+obj/
+live_sim
+live_replay
+tests/live_tests

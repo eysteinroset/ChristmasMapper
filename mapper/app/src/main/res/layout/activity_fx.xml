@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp">
+
+        <TextView
+            style="@style/Text.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/fx_app_name" />
+
+        <TextView
+            style="@style/Text.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/fx_subtitle"
+            android:textSize="14sp" />
+
+        <!-- Controller -->
+        <LinearLayout style="@style/Widget.Mapper.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/host"
+                    style="@style/Text.Body"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="xmaslights.local" />
+
+                <Button
+                    android:id="@+id/find"
+                    style="@style/Widget.Mapper.Button.Secondary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:minWidth="84dp"
+                    android:text="@string/fx_find" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/status"
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="" />
+
+            <Button
+                android:id="@+id/controllerSetup"
+                style="@style/Widget.Mapper.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:drawableStart="@drawable/ic_usb"
+                android:drawableEnd="@drawable/ic_chevron_right"
+                android:drawablePadding="12dp"
+                android:gravity="start|center_vertical"
+                android:minHeight="52dp"
+                android:text="@string/controller_setup" />
+        </LinearLayout>
+
+        <!-- Effects -->
+        <Button
+            android:id="@+id/fxFire"
+            style="@style/Widget.Mapper.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:minHeight="60dp"
+            android:text="@string/fx_fire"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/fxRainbow"
+            style="@style/Widget.Mapper.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:minHeight="60dp"
+            android:text="@string/fx_rainbow"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/fxAcross"
+            style="@style/Widget.Mapper.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:minHeight="60dp"
+            android:text="@string/fx_across"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/fxRed"
+            style="@style/Widget.Mapper.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:minHeight="60dp"
+            android:text="@string/fx_red"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/fxPurple"
+            style="@style/Widget.Mapper.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:minHeight="60dp"
+            android:text="@string/fx_purple"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/fxSnow"
+            style="@style/Widget.Mapper.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:minHeight="60dp"
+            android:text="@string/fx_snow"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/fxConfetti"
+            style="@style/Widget.Mapper.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:minHeight="60dp"
+            android:text="@string/fx_confetti"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/fxClock"
+            style="@style/Widget.Mapper.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:minHeight="60dp"
+            android:text="@string/fx_clock"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/fxText"
+            style="@style/Widget.Mapper.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:minHeight="60dp"
+            android:text="@string/fx_text"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/text"
+            style="@style/Widget.Mapper.EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="@string/fx_text_hint"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="textCapCharacters|textNoSuggestions"
+            android:maxLength="64" />
+
+        <!-- Colour of the clock/text -->
+        <LinearLayout style="@style/Widget.Mapper.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp">
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/fx_style_title" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/modeSolid"
+                    style="@style/Widget.Mapper.Button.Secondary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/fx_mode_solid"
+                    android:textSize="13sp" />
+
+                <Button
+                    android:id="@+id/modeFollow"
+                    style="@style/Widget.Mapper.Button.Secondary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/fx_mode_follow"
+                    android:textSize="13sp" />
+
+                <Button
+                    android:id="@+id/modeStatic"
+                    style="@style/Widget.Mapper.Button.Secondary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/fx_mode_static"
+                    android:textSize="13sp" />
+
+                <Button
+                    android:id="@+id/modeDown"
+                    style="@style/Widget.Mapper.Button.Secondary"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:paddingStart="4dp"
+                    android:paddingEnd="4dp"
+                    android:text="@string/fx_mode_down"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/fx_mode_hint"
+                android:textSize="12sp" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/fx_colour_r" />
+
+            <SeekBar
+                android:id="@+id/colR"
+                style="@style/Widget.Mapper.SeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="255" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/fx_colour_g" />
+
+            <SeekBar
+                android:id="@+id/colG"
+                style="@style/Widget.Mapper.SeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="255" />
+
+            <TextView
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/fx_colour_b" />
+
+            <SeekBar
+                android:id="@+id/colB"
+                style="@style/Widget.Mapper.SeekBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="255" />
+
+            <View
+                android:id="@+id/swatch"
+                android:layout_width="match_parent"
+                android:layout_height="10dp"
+                android:layout_marginTop="6dp"
+                android:background="#FF3C00" />
+
+            <Switch
+                android:id="@+id/mirror"
+                style="@style/Text.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/fx_mirror" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/fxDraw"
+            style="@style/Widget.Mapper.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:minHeight="64dp"
+            android:text="@string/fx_draw"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/fxOff"
+            style="@style/Widget.Mapper.Button.Danger"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:minHeight="64dp"
+            android:text="@string/fx_off"
+            android:textSize="20sp" />
+
+        <!-- Brightness -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                style="@style/Text.Body"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/fx_brightness" />
+
+            <TextView
+                android:id="@+id/brightValue"
+                style="@style/Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="64" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/bright"
+            style="@style/Widget.Mapper.SeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:max="247" />
+
+        <TextView
+            style="@style/Text.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/fx_brightness_hint"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

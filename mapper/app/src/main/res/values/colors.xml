@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep navy night, like the 3D viewer. -->
+    <color name="bg">#05080F</color>
+    <color name="surface">#0E1729</color>
+    <color name="surface2">#152038</color>
+    <color name="outline">#22314F</color>
+    <color name="disabled">#141C2E</color>
+
+    <color name="text">#FFFFFF</color>
+    <color name="text_muted">#9FB0CF</color>
+    <color name="text_dim">#5E7092</color>
+    <color name="text_on_accent">#04121C</color>
+
+    <color name="accent">#4FC3F7</color>
+    <color name="accent_soft">#264FC3F7</color>
+    <color name="green">#43A047</color>
+    <color name="green_button">#2F8F3A</color>
+    <color name="green_bright">#66D17A</color>
+    <color name="amber">#FFB300</color>
+    <color name="red">#E53935</color>
+    <color name="red_text">#FF6F6B</color>
+
+    <color name="overlay">#B3070C16</color>
+    <color name="scrim">#E005080F</color>
+</resources>

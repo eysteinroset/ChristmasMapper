@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main action: cyan, rounded. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#3304121C">
+    <item>
+        <selector>
+            <item android:state_enabled="false">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <solid android:color="@color/disabled" />
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <solid android:color="@color/accent" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+</ripple>

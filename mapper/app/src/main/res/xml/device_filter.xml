@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- USB-serial bridges on ESP32 boards: plugging one in offers to open the controller guide.
+     Decimal ids (vendor 0x1A86 = 6790 …), which every Android version parses. -->
+<resources>
+    <!-- WCH CH340 (the DevKit) / CH341 / CH9102 -->
+    <usb-device vendor-id="6790" product-id="29987" />
+    <usb-device vendor-id="6790" product-id="21795" />
+    <usb-device vendor-id="6790" product-id="21972" />
+    <!-- Silicon Labs CP2102 / CP2104 -->
+    <usb-device vendor-id="4292" product-id="60000" />
+    <!-- FTDI FT232R, FT231X -->
+    <usb-device vendor-id="1027" product-id="24577" />
+    <usb-device vendor-id="1027" product-id="24597" />
+</resources>
